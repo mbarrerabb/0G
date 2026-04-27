@@ -25,7 +25,7 @@
 ## 📂 Estructura del Proyecto
 
 ```
-Cero-Gluten-Boutique-Mario-Barrera-Barco/
+0Gluten-Boutique/
 ├── index.html              # Página de inicio
 ├── pages/
 │   ├── cestas.html         # Catálogo de cestas
@@ -36,6 +36,8 @@ Cero-Gluten-Boutique-Mario-Barrera-Barco/
 │   ├── blog.html           # Blog
 │   ├── nosotros.html       # Sobre nosotros
 │   ├── contacto.html       # Contacto
+│   ├── carrito.html+js     # Carrito y su lógica
+│   ├── responsive.css      # Estilos responsivos
 │   └── styles.css          # Estilos globales
 ├── IMG/                    # Imágenes del proyecto
 ├── fuentes/                # Fuentes del proyecto
